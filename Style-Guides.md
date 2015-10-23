@@ -1,2 +1,2 @@
-* ### [Coffeescript Style Guide](https://github.com/mazhekin/coffee-angular-style-guide/wiki/Coffeescript-style-guide)
-### * [Coffeescript Angular Style guide](https://github.com/mazhekin/coffee-angular-style-guide/wiki/Coffeescript-Angular-Style-guide)
+* [Coffeescript Style Guide](https://github.com/mazhekin/coffee-angular-style-guide/wiki/Coffeescript-style-guide)
+* [Coffeescript Angular Style guide](https://github.com/mazhekin/coffee-angular-style-guide/wiki/Coffeescript-Angular-Style-guide)
